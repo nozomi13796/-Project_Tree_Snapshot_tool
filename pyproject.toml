@@ -1,0 +1,9 @@
+[project]
+name = "snapshot-tool"
+version = "0.1.0"
+description = "Project snapshot generator"
+authors = [{name = "Nozomi"}]
+requires-python = ">=3.10"
+
+[project.scripts]
+snapshot = "snapshot_tool.cli:main"
